@@ -1,0 +1,104 @@
+{
+ "seat_wr": [
+  0.349,
+  0.327,
+  0.323
+ ],
+ "first_wr": 0.349,
+ "rounds_mean": 9.2,
+ "rounds_p10_p90": [
+  7,
+  12
+ ],
+ "timeout": 0.0,
+ "comeback": 0.683,
+ "lead_changes": 1.89,
+ "close_games": 0.892,
+ "win_score_mean": 27.8,
+ "options_per_decision": 10.9,
+ "pass_rate": 0.0,
+ "attacks_per_player_round": 0.43,
+ "nuuh_per_game": 3.05,
+ "cards": {
+  "Artist's Call": {
+   "plays_per_game": 3.41,
+   "use_rate": 1.14,
+   "wr_played": 0.402,
+   "wr_not": 0.151,
+   "lift": 0.251
+  },
+  "Fire at the Warehouse": {
+   "plays_per_game": 0.46,
+   "use_rate": 0.15,
+   "wr_played": 0.323,
+   "wr_not": 0.335,
+   "lift": -0.012
+  },
+  "Corporate Merger": {
+   "plays_per_game": 2.75,
+   "use_rate": 0.92,
+   "wr_played": 0.365,
+   "wr_not": 0.275,
+   "lift": 0.09
+  },
+  "Board Review": {
+   "plays_per_game": 2.57,
+   "use_rate": 0.86,
+   "wr_played": 0.309,
+   "wr_not": 0.373,
+   "lift": -0.064
+  },
+  "Start a Riot": {
+   "plays_per_game": 2.65,
+   "use_rate": 0.88,
+   "wr_played": 0.328,
+   "wr_not": 0.342,
+   "lift": -0.014
+  },
+  "Permit": {
+   "plays_per_game": 2.93,
+   "use_rate": 0.73,
+   "wr_played": 0.313,
+   "wr_not": 0.37,
+   "lift": -0.057
+  },
+  "Artist's Seal": {
+   "plays_per_game": 1.08,
+   "use_rate": 0.36,
+   "wr_played": 0.472,
+   "wr_not": 0.261,
+   "lift": 0.212
+  },
+  "Blockbuster Show": {
+   "plays_per_game": 0.34,
+   "use_rate": 0.17,
+   "wr_played": 0.317,
+   "wr_not": 0.335,
+   "lift": -0.018
+  },
+  "Installation": {
+   "plays_per_game": 2.59,
+   "use_rate": 0.65,
+   "wr_played": 0.333,
+   "wr_not": 0.333,
+   "lift": 0.0
+  }
+ },
+ "persona_wr": {
+  "Smart": 0.366,
+  "Builder": 0.353,
+  "Raider": 0.281
+ },
+ "scorecard": {
+  "Fairness (seat balance)": 10.0,
+  "Pace (rounds)": 10.0,
+  "Many paths to win": 10.0,
+  "Comebacks": 1.2,
+  "Close finishes": 8.9,
+  "Interaction": 10.0,
+  "Every card matters": 4.0,
+  "Decisive (no stalls)": 10.0,
+  "Meaningful choices": 10.0,
+  "OVERALL": 8.23
+ }
+}

@@ -1,0 +1,104 @@
+{
+ "seat_wr": [
+  0.361,
+  0.315,
+  0.324
+ ],
+ "first_wr": 0.361,
+ "rounds_mean": 9.0,
+ "rounds_p10_p90": [
+  7,
+  11
+ ],
+ "timeout": 0.0,
+ "comeback": 0.688,
+ "lead_changes": 1.9,
+ "close_games": 0.847,
+ "win_score_mean": 26.1,
+ "options_per_decision": 10.2,
+ "pass_rate": 0.0,
+ "attacks_per_player_round": 0.43,
+ "nuuh_per_game": 2.91,
+ "cards": {
+  "Artist's Call": {
+   "plays_per_game": 3.27,
+   "use_rate": 1.09,
+   "wr_played": 0.399,
+   "wr_not": 0.169,
+   "lift": 0.23
+  },
+  "Fire at the Warehouse": {
+   "plays_per_game": 0.41,
+   "use_rate": 0.14,
+   "wr_played": 0.304,
+   "wr_not": 0.338,
+   "lift": -0.034
+  },
+  "Corporate Merger": {
+   "plays_per_game": 2.67,
+   "use_rate": 0.89,
+   "wr_played": 0.361,
+   "wr_not": 0.285,
+   "lift": 0.076
+  },
+  "Board Review": {
+   "plays_per_game": 2.67,
+   "use_rate": 0.89,
+   "wr_played": 0.314,
+   "wr_not": 0.368,
+   "lift": -0.054
+  },
+  "Start a Riot": {
+   "plays_per_game": 2.66,
+   "use_rate": 0.89,
+   "wr_played": 0.32,
+   "wr_not": 0.356,
+   "lift": -0.036
+  },
+  "Permit": {
+   "plays_per_game": 3.17,
+   "use_rate": 0.79,
+   "wr_played": 0.304,
+   "wr_not": 0.398,
+   "lift": -0.094
+  },
+  "Artist's Seal": {
+   "plays_per_game": 1.18,
+   "use_rate": 0.39,
+   "wr_played": 0.467,
+   "wr_not": 0.254,
+   "lift": 0.212
+  },
+  "Blockbuster Show": {
+   "plays_per_game": 0.31,
+   "use_rate": 0.15,
+   "wr_played": 0.347,
+   "wr_not": 0.332,
+   "lift": 0.015
+  },
+  "Installation": {
+   "plays_per_game": 2.77,
+   "use_rate": 0.69,
+   "wr_played": 0.347,
+   "wr_not": 0.308,
+   "lift": 0.04
+  }
+ },
+ "persona_wr": {
+  "Smart": 0.381,
+  "Builder": 0.329,
+  "Raider": 0.29
+ },
+ "scorecard": {
+  "Fairness (seat balance)": 9.9,
+  "Pace (rounds)": 10.0,
+  "Many paths to win": 10.0,
+  "Comebacks": 1.1,
+  "Close finishes": 10.0,
+  "Interaction": 10.0,
+  "Every card matters": 4.0,
+  "Decisive (no stalls)": 10.0,
+  "Meaningful choices": 10.0,
+  "OVERALL": 8.33
+ }
+}

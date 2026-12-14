@@ -1,0 +1,106 @@
+{
+ "seat_wr": [
+  0.559,
+  0.441
+ ],
+ "first_wr": 0.559,
+ "rounds_mean": 15.1,
+ "rounds_p10_p90": [
+  12,
+  19
+ ],
+ "timeout": 0.0,
+ "comeback": 0.43,
+ "lead_changes": 1.75,
+ "close_games": 0.911,
+ "win_score_mean": 46.0,
+ "options_per_decision": 8.8,
+ "pass_rate": 0.001,
+ "attacks_per_player_round": 0.42,
+ "nuuh_per_game": 3.18,
+ "cards": {
+  "Artist's Call": {
+   "plays_per_game": 3.14,
+   "use_rate": 1.05,
+   "wr_played": 0.551,
+   "wr_not": 0.202,
+   "lift": 0.349
+  },
+  "Fire at the Warehouse": {
+   "plays_per_game": 0.8,
+   "use_rate": 0.27,
+   "wr_played": 0.489,
+   "wr_not": 0.505,
+   "lift": -0.016
+  },
+  "Corporate Merger": {
+   "plays_per_game": 2.85,
+   "use_rate": 0.95,
+   "wr_played": 0.507,
+   "wr_not": 0.467,
+   "lift": 0.04
+  },
+  "Board Review": {
+   "plays_per_game": 2.8,
+   "use_rate": 0.93,
+   "wr_played": 0.483,
+   "wr_not": 0.584,
+   "lift": -0.1
+  },
+  "Start a Riot": {
+   "plays_per_game": 3.0,
+   "use_rate": 1.0,
+   "wr_played": 0.523,
+   "wr_not": 0.382,
+   "lift": 0.14
+  },
+  "Permit": {
+   "plays_per_game": 3.58,
+   "use_rate": 0.9,
+   "wr_played": 0.484,
+   "wr_not": 0.643,
+   "lift": -0.159
+  },
+  "Artist's Seal": {
+   "plays_per_game": 2.0,
+   "use_rate": 0.67,
+   "wr_played": 0.552,
+   "wr_not": 0.362,
+   "lift": 0.189
+  },
+  "Blockbuster Show": {
+   "plays_per_game": 1.19,
+   "use_rate": 0.6,
+   "wr_played": 0.494,
+   "wr_not": 0.506,
+   "lift": -0.012
+  },
+  "Installation": {
+   "plays_per_game": 3.33,
+   "use_rate": 0.83,
+   "wr_played": 0.504,
+   "wr_not": 0.469,
+   "lift": 0.035
+  }
+ },
+ "smart_vs_random": 0.978,
+ "persona_wr": {
+  "Smart": 0.551,
+  "Builder": 0.55,
+  "Raider": 0.513,
+  "Hoarder": 0.386
+ },
+ "scorecard": {
+  "Fairness (seat balance)": 8.3,
+  "Pace (rounds)": 6.9,
+  "Skill rewarded": 8.1,
+  "Many paths to win": 8.5,
+  "Comebacks": 9.7,
+  "Close finishes": 8.5,
+  "Interaction": 10.0,
+  "Every card matters": 5.5,
+  "Decisive (no stalls)": 10.0,
+  "Meaningful choices": 10.0,
+  "OVERALL": 8.55
+ }
+}

@@ -1,0 +1,104 @@
+{
+ "seat_wr": [
+  0.36,
+  0.319,
+  0.321
+ ],
+ "first_wr": 0.36,
+ "rounds_mean": 9.4,
+ "rounds_p10_p90": [
+  7,
+  12
+ ],
+ "timeout": 0.0,
+ "comeback": 0.672,
+ "lead_changes": 2.04,
+ "close_games": 0.726,
+ "win_score_mean": 28.1,
+ "options_per_decision": 10.3,
+ "pass_rate": 0.0,
+ "attacks_per_player_round": 0.44,
+ "nuuh_per_game": 3.05,
+ "cards": {
+  "Artist's Call": {
+   "plays_per_game": 3.47,
+   "use_rate": 1.16,
+   "wr_played": 0.403,
+   "wr_not": 0.136,
+   "lift": 0.266
+  },
+  "Fire at the Warehouse": {
+   "plays_per_game": 0.44,
+   "use_rate": 0.15,
+   "wr_played": 0.305,
+   "wr_not": 0.338,
+   "lift": -0.032
+  },
+  "Corporate Merger": {
+   "plays_per_game": 2.84,
+   "use_rate": 0.95,
+   "wr_played": 0.357,
+   "wr_not": 0.286,
+   "lift": 0.071
+  },
+  "Board Review": {
+   "plays_per_game": 2.86,
+   "use_rate": 0.95,
+   "wr_played": 0.32,
+   "wr_not": 0.361,
+   "lift": -0.041
+  },
+  "Start a Riot": {
+   "plays_per_game": 2.83,
+   "use_rate": 0.94,
+   "wr_played": 0.32,
+   "wr_not": 0.359,
+   "lift": -0.039
+  },
+  "Permit": {
+   "plays_per_game": 3.35,
+   "use_rate": 0.84,
+   "wr_played": 0.307,
+   "wr_not": 0.4,
+   "lift": -0.093
+  },
+  "Artist's Seal": {
+   "plays_per_game": 1.33,
+   "use_rate": 0.44,
+   "wr_played": 0.485,
+   "wr_not": 0.228,
+   "lift": 0.256
+  },
+  "Blockbuster Show": {
+   "plays_per_game": 0.38,
+   "use_rate": 0.19,
+   "wr_played": 0.39,
+   "wr_not": 0.326,
+   "lift": 0.065
+  },
+  "Installation": {
+   "plays_per_game": 2.87,
+   "use_rate": 0.72,
+   "wr_played": 0.335,
+   "wr_not": 0.329,
+   "lift": 0.006
+  }
+ },
+ "persona_wr": {
+  "Smart": 0.381,
+  "Builder": 0.337,
+  "Raider": 0.282
+ },
+ "scorecard": {
+  "Fairness (seat balance)": 9.9,
+  "Pace (rounds)": 10.0,
+  "Many paths to win": 10.0,
+  "Comebacks": 1.6,
+  "Close finishes": 10.0,
+  "Interaction": 10.0,
+  "Every card matters": 4.0,
+  "Decisive (no stalls)": 10.0,
+  "Meaningful choices": 10.0,
+  "OVERALL": 8.39
+ }
+}

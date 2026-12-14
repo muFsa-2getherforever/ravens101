@@ -1,0 +1,106 @@
+{
+ "seat_wr": [
+  0.249,
+  0.253,
+  0.245,
+  0.253
+ ],
+ "first_wr": 0.249,
+ "rounds_mean": 7.6,
+ "rounds_p10_p90": [
+  6,
+  9
+ ],
+ "timeout": 0.0,
+ "comeback": 0.741,
+ "lead_changes": 1.99,
+ "close_games": 0.558,
+ "win_score_mean": 24.0,
+ "options_per_decision": 11.7,
+ "pass_rate": 0.0,
+ "attacks_per_player_round": 0.51,
+ "nuuh_per_game": 3.86,
+ "cards": {
+  "Artist's Call": {
+   "plays_per_game": 5.22,
+   "use_rate": 1.74,
+   "wr_played": 0.315,
+   "wr_not": 0.04,
+   "lift": 0.275
+  },
+  "Fire at the Warehouse": {
+   "plays_per_game": 0.38,
+   "use_rate": 0.13,
+   "wr_played": 0.25,
+   "wr_not": 0.25,
+   "lift": -0.001
+  },
+  "Corporate Merger": {
+   "plays_per_game": 3.16,
+   "use_rate": 1.05,
+   "wr_played": 0.257,
+   "wr_not": 0.24,
+   "lift": 0.017
+  },
+  "Board Review": {
+   "plays_per_game": 3.67,
+   "use_rate": 1.22,
+   "wr_played": 0.232,
+   "wr_not": 0.278,
+   "lift": -0.046
+  },
+  "Start a Riot": {
+   "plays_per_game": 2.9,
+   "use_rate": 0.97,
+   "wr_played": 0.235,
+   "wr_not": 0.267,
+   "lift": -0.032
+  },
+  "Permit": {
+   "plays_per_game": 3.3,
+   "use_rate": 0.83,
+   "wr_played": 0.221,
+   "wr_not": 0.292,
+   "lift": -0.071
+  },
+  "Artist's Seal": {
+   "plays_per_game": 1.27,
+   "use_rate": 0.42,
+   "wr_played": 0.374,
+   "wr_not": 0.196,
+   "lift": 0.178
+  },
+  "Blockbuster Show": {
+   "plays_per_game": 0.22,
+   "use_rate": 0.11,
+   "wr_played": 0.292,
+   "wr_not": 0.248,
+   "lift": 0.044
+  },
+  "Installation": {
+   "plays_per_game": 2.64,
+   "use_rate": 0.66,
+   "wr_played": 0.252,
+   "wr_not": 0.248,
+   "lift": 0.003
+  }
+ },
+ "persona_wr": {
+  "Smart": 0.273,
+  "Builder": 0.263,
+  "Raider": 0.201,
+  "Hoarder": 0.263
+ },
+ "scorecard": {
+  "Fairness (seat balance)": 10.0,
+  "Pace (rounds)": 10.0,
+  "Many paths to win": 10.0,
+  "Comebacks": 1.0,
+  "Close finishes": 10.0,
+  "Interaction": 10.0,
+  "Every card matters": 4.0,
+  "Decisive (no stalls)": 10.0,
+  "Meaningful choices": 10.0,
+  "OVERALL": 8.33
+ }
+}
